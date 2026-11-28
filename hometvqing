@@ -342,8 +342,8 @@ https://vidio123.mikrofast.web.id/vidio/204/index.mpd
 #https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 
 
-#EXTINF:-1 tvg-logo="https://github.com/eepunx/canlog/raw/refs/heads/main/sctv.png" group-title="🇮🇩| Indonesia",SCTV
-
+#EXTINF:-1 tvg-logo="https://github.com/eepunx/canlog/raw/refs/heads/main/sctv.png" group-title="🇮🇩| Indonesia",SCTV (ryl)
+http://royaltv.world:25461/live/S1048/9886/101.ts
 
 
 ====antv====
